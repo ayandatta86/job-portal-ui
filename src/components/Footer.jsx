@@ -189,7 +189,8 @@ const Footer = () => {
                   role="tooltip"
                   className="pointer-events-none absolute z-20 bottom-full left-1/2 -translate-x-1/2 mb-3 w-64 rounded-lg bg-gray-900 border border-gray-700 px-3 py-2 text-xs text-gray-200 shadow-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus:opacity-100 group-focus:visible transition-opacity duration-300"
                 >
-                  Questions or feedback? Get in touch with the JobPortal team.
+                  Facing a problem? Send a message to the admin team and we will
+                  help you resolve it.
                 </div>
               </Link>
             </div>
